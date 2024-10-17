@@ -1,5 +1,3 @@
-### Slack permissions:
-
   On behalf of users:
 
     View information about a user’s identity
