@@ -14,14 +14,14 @@ The main part here is ensuring that the secrets are created in your cloned/forke
 
   On behalf of users:
 
-    - View information about a user’s identity
-    - View people in a workspace
-    - View email addresses of people in a workspace
+    View information about a user’s identity
+    View people in a workspace
+    View email addresses of people in a workspace
   On behalf of the app:
 
-    - Send messages as @jackaas with a customized username and avatar
-    - Send messages as @jackaas
-    - View messages and other content in direct messages that JackaaS has been added to
+    Send messages as @jackaas with a customized username and avatar
+    Send messages as @jackaas
+    View messages and other content in direct messages that JackaaS has been added to
   
   Add the secrets and tokens as GitHub secrets with the following names:
 
@@ -31,31 +31,31 @@ The main part here is ensuring that the secrets are created in your cloned/forke
 
 ### JAMF privileges:
 
-  - Create Device Name Patterns
-  - Read Computer Check-In
-  - Read Computers
-  - Read Jamf Content Distribution Server Files 
-  - Read Device Name Patterns 
-  - Send Computer Remote Lock Command 
-  - Read Smart Computer Groups 
-  - Read Computer Inventory Collection 
-  - View Disk Encryption Recovery Key 
-  - Create Smart Computer Groups 
-  - Read Computer Extension Attributes 
-  - Read Accounts 
-  - Read Scripts
+    Create Device Name Patterns
+    Read Computer Check-In
+    Read Computers
+    Read Jamf Content Distribution Server Files 
+    Read Device Name Patterns 
+    Send Computer Remote Lock Command 
+    Read Smart Computer Groups 
+    Read Computer Inventory Collection 
+    View Disk Encryption Recovery Key 
+    Create Smart Computer Groups 
+    Read Computer Extension Attributes 
+    Read Accounts 
+    Read Scripts
 
 
 ### A few more GitHub secrets:
-  - `GCF_NAME`
-  - `GCF_REGION` 
-  - `GCF_PROJECT`
-  - `PROJECT_ID`
-  - `GCF_SERVICE_ACCOUNT`
-  - `JAMF_CLIENT_ID`
-  - `JAMF_CLIENT_SECRET`
-  - `SLACK_BOT_TOKEN`
-  - `SLACK_SIGNING_SECRET`
-  - `SLACK_USER_TOKEN`
+    GCF_NAME
+    GCF_REGION 
+    GCF_PROJECT
+    PROJECT_ID
+    GCF_SERVICE_ACCOUNT
+    JAMF_CLIENT_ID
+    JAMF_CLIENT_SECRET
+    SLACK_BOT_TOKEN
+    SLACK_SIGNING_SECRET
+    SLACK_USER_TOKEN
 
 - And a secret for `COMPANY_DOMAIN` as well.
