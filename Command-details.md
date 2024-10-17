@@ -5,15 +5,15 @@
 list app store apps installed per client or for all (top 10) <br/>
 <br/>
 
-### count_group: <br/>
+### count group: <br/>
 <br/> count members of smart group <br/>
 <br/>
 
-### count_computers: <br/>
+### count computers: <br/>
 <br/> count computers that fall under a subset of info. <br/>
 <br/>
 
-### create_group: <br/>
+### create group: <br/>
 <br/> create smart or static group <br/>
 <br/>
 
@@ -81,5 +81,5 @@ list app store apps installed per client or for all (top 10) <br/>
 <br/> display recovery key for a client <br/>
 <br/>
 
-### show_script: <br/>
+### show script: <br/>
 <br/> display a list of all scripts or contents of a script <br/>
