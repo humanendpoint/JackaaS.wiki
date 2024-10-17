@@ -1,1 +1,1 @@
-# A little more detail on each command
+# Details on each command
