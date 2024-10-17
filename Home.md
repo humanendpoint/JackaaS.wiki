@@ -11,7 +11,7 @@ My company at the time also was interested in something like this where you coul
 Of course, there are more common ways to do this (build your own frontend for IT Support seems to be the norm these days) as companies want to restrict direct access to management apps.
 
 
-For this purpose, this Slack app was born, where mostly information can be **retrieved**, but it currently also includes some actionable commands as well (like displaying a filevault key).
+For this purpose, this Slack app was born, where mostly information can be **retrieved**, but it currently also includes some action commands as well (like displaying a filevault key).
 <br>
 
 ## Noteworthy things
