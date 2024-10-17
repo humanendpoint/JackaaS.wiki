@@ -5,7 +5,6 @@
     - [Slack app](Slack-permissions)
     - [JAMF API client](JAMFAPI)
 * [Other GitHub Secrets](Other)
-* [[Commands]]
 * [[Command details]]
     - [[appstore]]
     - [[count group]]
