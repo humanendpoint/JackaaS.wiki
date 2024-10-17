@@ -1,6 +1,6 @@
 ### Introduction
 * [Getting Started](Home)
-* [[Overview]]
+* [[Overview](Setup)
 * [[Commands]]
 * [[Command details]]
     - [[appstore]]
