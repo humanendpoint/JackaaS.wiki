@@ -6,5 +6,5 @@
 
 ## Setup
 
-- Ensure you have added all secrets required to GitHub Secrets. Doublecheck naming.
-- Run the `JackaaS Release` workflow
+- Ensure you have added all secrets required to GitHub Secrets, they are all included in the sections right below this Setup wiki page. Doublecheck naming.
+- Run the `JackaaS Release` workflow to upload the function scripts to GCF
