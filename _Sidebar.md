@@ -13,6 +13,7 @@
     - [[devicelock]]
     - [[duplicates]]
     - [[extension attributes]]
+    - [[files]]
     - [[help]]
     - [[flush]]
     - [[lockpass]]
