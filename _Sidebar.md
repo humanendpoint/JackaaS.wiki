@@ -1,6 +1,10 @@
 ### Introduction
 * [Getting Started](Home)
 * [Overview](Setup)
+* Permissions
+    - [[Slack app]]
+    - [[JAMF API client]]
+* [Other GitHub related](Other)
 * [[Commands]]
 * [[Command details]]
     - [[appstore]]
