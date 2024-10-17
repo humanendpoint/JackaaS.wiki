@@ -54,8 +54,5 @@ The main part here is ensuring that the secrets are created in your cloned/forke
     GCF_SERVICE_ACCOUNT
     JAMF_CLIENT_ID
     JAMF_CLIENT_SECRET
-    SLACK_BOT_TOKEN
-    SLACK_SIGNING_SECRET
-    SLACK_USER_TOKEN
 
-- And a secret for `COMPANY_DOMAIN` as well.
+And a secret for `COMPANY_DOMAIN` as well, in the format of `company.com`.
