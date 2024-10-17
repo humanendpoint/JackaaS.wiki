@@ -1,4 +1,4 @@
-### Introduction
+### Contents
 * [Getting Started](Home)
 * [Setup](Setup)
 * Permissions
