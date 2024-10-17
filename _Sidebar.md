@@ -2,8 +2,8 @@
 * [Getting Started](Home)
 * [Overview](Setup)
 * Permissions
-    - [[Slack app]]
-    - [[JAMF API client]]
+    - [[Slack app](Slack permissions)]
+    - [JAMF API client](JAMF API client privileges)
 * [Other GitHub related](Other)
 * [[Commands]]
 * [[Command details]]
