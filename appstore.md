@@ -11,3 +11,8 @@ or
 `appstore all 25`
 
 to list the top 25 apps across all clients
+
+#### Screenshot
+
+![Screenshot 2024-10-17 at 17 53 10](https://github.com/user-attachments/assets/8b425722-f837-43a4-9088-6613df07cfa1)
+
