@@ -1,6 +1,6 @@
 ### Introduction
 * [Getting Started](Home)
-* [Overview](Setup)
+* [Setup](Setup)
 * Permissions
     - [Slack app](Slack-permissions)
     - [JAMF API client](JAMFAPI)
