@@ -16,3 +16,7 @@ Example usage:
 or 
 
 `chart bar apps`
+
+#### Screenshot
+
+![image](https://github.com/user-attachments/assets/263fa613-a6d6-48ec-8e68-a4cd5876b08b)
