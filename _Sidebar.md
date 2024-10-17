@@ -3,7 +3,7 @@
 * [Setup](Setup)
 * Permissions
     - [Slack app](Slack-permissions)
-    - [JAMF API client](JAMFAPI)
+    - [JAMF API client](JAMF API Client)
 * [Other GitHub Secrets](Other)
 * [[Command details]]
     - [[appstore]]
