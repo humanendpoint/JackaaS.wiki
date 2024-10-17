@@ -4,7 +4,7 @@ This command lists all app store apps installed for a client, or provides a top 
 
 Example usage:
 
-`appstore u.sername`
+`appstore <client>`
 
 or
 
