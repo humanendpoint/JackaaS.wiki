@@ -6,4 +6,4 @@ Example usage:
 
 `reboots <all/client>`
 
-* Requires a extension attribute named "Last Restart" outputting last restart time in UTC.
+Note: Requires a extension attribute named "Last Restart" outputting last restart time in UTC.
